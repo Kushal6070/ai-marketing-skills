@@ -1,0 +1,148 @@
+{
+  "name": "ai-marketing-skills",
+  "owner": {
+    "name": "Kushal6070"
+  },
+  "metadata": {
+    "description": "Marketing skills for AI agents: SEO, AI search, content, social, design, email, outbound, analytics",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "all",
+      "description": "Every skill in this repo (install this or individual categories, not both)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/strategy/marketing-psychology",
+        "./skills/strategy/product-marketing-context",
+        "./skills/seo/free-backlinks",
+        "./skills/seo/programmatic-seo",
+        "./skills/seo/schema-markup",
+        "./skills/seo/seo-audit",
+        "./skills/seo/seo-hreflang",
+        "./skills/seo/seo-images",
+        "./skills/seo/seo-schema",
+        "./skills/seo/seo-technical",
+        "./skills/seo/site-architecture",
+        "./skills/ai-search/ai-seo",
+        "./skills/ai-search/seo-geo",
+        "./skills/content/blog-manager",
+        "./skills/content/blog-planner",
+        "./skills/content/blog-writer",
+        "./skills/content/content-strategy",
+        "./skills/content/copywriting",
+        "./skills/social/social-content",
+        "./skills/social/social-creatives",
+        "./skills/design/design-reference",
+        "./skills/design/web-graphics",
+        "./skills/email/emails",
+        "./skills/email/lead-magnets",
+        "./skills/outbound/linkedin-outreach",
+        "./skills/outbound/prospect-search",
+        "./skills/analytics/analytics-tracking",
+        "./skills/analytics/google-search-console"
+      ]
+    },
+    {
+      "name": "strategy",
+      "description": "Shared product marketing context file and marketing psychology",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/strategy/marketing-psychology",
+        "./skills/strategy/product-marketing-context"
+      ]
+    },
+    {
+      "name": "seo",
+      "description": "SEO audits, technical SEO, images, hreflang, schema, programmatic SEO, site architecture, directory backlinks",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/seo/free-backlinks",
+        "./skills/seo/programmatic-seo",
+        "./skills/seo/schema-markup",
+        "./skills/seo/seo-audit",
+        "./skills/seo/seo-hreflang",
+        "./skills/seo/seo-images",
+        "./skills/seo/seo-schema",
+        "./skills/seo/seo-technical",
+        "./skills/seo/site-architecture"
+      ]
+    },
+    {
+      "name": "ai-search",
+      "description": "Get cited by AI search: AI Overviews, ChatGPT search, Perplexity (AEO / GEO)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-search/ai-seo",
+        "./skills/ai-search/seo-geo"
+      ]
+    },
+    {
+      "name": "content",
+      "description": "Content strategy, copywriting, and a plan → write → publish blog pipeline",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/content/blog-manager",
+        "./skills/content/blog-planner",
+        "./skills/content/blog-writer",
+        "./skills/content/content-strategy",
+        "./skills/content/copywriting"
+      ]
+    },
+    {
+      "name": "social",
+      "description": "LinkedIn and X posts, repurposing, and SVG social visuals",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/social/social-content",
+        "./skills/social/social-creatives"
+      ]
+    },
+    {
+      "name": "design",
+      "description": "Turn design references into components and build diagrams for web pages",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/design/design-reference",
+        "./skills/design/web-graphics"
+      ]
+    },
+    {
+      "name": "email",
+      "description": "Lifecycle email sequences and lead magnets",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/email/emails",
+        "./skills/email/lead-magnets"
+      ]
+    },
+    {
+      "name": "outbound",
+      "description": "Build ICP prospect lists and run LinkedIn outreach",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/outbound/linkedin-outreach",
+        "./skills/outbound/prospect-search"
+      ]
+    },
+    {
+      "name": "analytics",
+      "description": "Analytics tracking plans and Google Search Console analysis",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/analytics/analytics-tracking",
+        "./skills/analytics/google-search-console"
+      ]
+    }
+  ]
+}

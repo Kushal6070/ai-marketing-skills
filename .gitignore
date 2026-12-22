@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Never commit credentials or the per-company context file
+.env
+*.json.key
+service-account*.json
+.agents/
